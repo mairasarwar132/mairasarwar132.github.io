@@ -10,7 +10,7 @@ Premium static portfolio for Maira Sarwar, a Flutter and Mobile Application Deve
 - Verified education, experience, certifications and project information
 - Real portrait and downloadable CV
 - Project category filtering
-- Contextual WhatsApp CTAs and floating contact button
+- Email-only contact CTAs with contextual message drafts
 - Mailto contact form fallback
 - Active-section navigation and accessible mobile menu
 - Reduced-motion support and semantic page structure
